@@ -1,7 +1,7 @@
 {
   "global": "SimUI",
   "pkg": "simui-lovelace",
-  "pkgDir": "/Users/michael/Development/simui-lovelace",
+  "pkgDir": ".",
   "extraEntries": [],
   "exported": [],
   "storybookStatic": null,
